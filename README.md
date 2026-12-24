@@ -1,4 +1,4 @@
 # Git_Course
 zero web course
 
-Project Note
+Project Notes
